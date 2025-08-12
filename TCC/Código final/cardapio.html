@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio</title>
+    <link rel="stylesheet" href="styles_cardapio.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/norwester" rel="stylesheet">
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+    <!--Importando a fonte "Norwester" para o VS Code-->
+    <meta name="theme-color" content="#f5f5f5">
+</head>
+
+<body>
+
+    <!--Cabeçalho-->
+    <header class="fundo">
+        <div class="Superior_Tela01">
+            <div class="logo">
+                <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+            </div>
+            <img src="imagens/fonte_cardapio.png" alt="Cardápio">
+            <div class="logo">
+                <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+            </div>
+        </div>
+    </header>
+
+    <!--Logo maior da primeira seção-->
+    <section class="logo-maior">
+        <img src="imagens/Sanctus Panis.png" alt="Logo principal">
+    </section>
+
+    <!--Faixa de opções-->
+    <nav class="fundo">
+        <div class="faixa-opcoes">
+            <div class="opcoes">
+                <a href="index.html">
+                    <img src="imagens/icone_inicio.png" alt="Início">
+                    <span>INÍCIO</span>
+                </a>
+            </div>
+            <div class="opcoes">
+                <a href="https://encurtador.com.br/a76fD" target="_blank">
+                    <img src="imagens/icone_localizacao.png" alt="Nossa localização">
+                    <span>NOSSO ENDEREÇO</span>
+                </a>
+            </div>
+            <div class="opcoes">
+                <a href="https://encurtador.com.br/eYuIa" target="_blank">
+                    <img src="imagens/icone_instagram.png" alt="Instagram">
+                    <span>INSTAGRAM</span>
+                </a>
+            </div>
+            <div class="opcoes">
+                <a href="#final">
+                    <img src="imagens/icone_informacao.png" alt="Sobre nós">
+                    <span>SOBRE</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!--Opções de lanches para escolha-->
+
+    <!-- Seção Hambúrgueres -->
+    <section class="categoria">
+        <div class="fundo-escolha">
+            <div class="faixa-escolha">
+                <h2>HAMBÚRGUERES</h2>
+            </div>
+        </div>
+        <div class="faixa-escolha2"></div>
+        <div class="cardapio-escolha" id="hamburgueres">
+
+            <!-- X-Tudo -->
+            <div class="produto">
+                <img src="imagens/Img_x_tudo.png" alt="Img X-Tudo">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>X-Tudo</span>
+                        <div class="pontos"></div>
+                        <span>R$15,90</span>
+                    </div>
+                    <p>Pão, carne de hambúrguer, maionese, salada, bacon, costela e ovo.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('xtudo')">−</button>
+                    <span class="quant-display" id="xtudo-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('xtudo')">+</button>
+                </div>
+            </div>
+
+            <!-- X-Bacon -->
+            <div class="produto">
+                <img src="imagens/Img_x_bacon.png" alt="Img X-Bacon">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>X-Bacon</span>
+                        <div class="pontos"></div>
+                        <span>R$15,90</span>
+                    </div>
+                    <p>Pão, carne de hambúrguer, salada e maionese.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('xbacon')">−</button>
+                    <span class="quant-display" id="xbacon-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('xbacon')">+</button>
+                </div>
+            </div>
+
+            <!-- X-Salada -->
+            <div class="produto">
+                <img src="imagens/Img_x_salada.png" alt="Img X-Salada">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>X-Salada</span>
+                        <div class="pontos"></div>
+                        <span>R$15,90</span>
+                    </div>
+                    <p>Pão, carne de hambúrguer, maionese e bacon.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('xsalada')">−</button>
+                    <span class="quant-display" id="xsalada-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('xsalada')">+</button>
+                </div>
+            </div>
+
+            <!-- X-Costela -->
+            <div class="produto">
+                <img src="imagens/Img_x_costela.png" alt="Img X-Costela">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>X-Costela</span>
+                        <div class="pontos"></div>
+                        <span>R$15,90</span>
+                    </div>
+                    <p>Pão, carne de hambúrguer, maionese e costela.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('xcostela')">−</button>
+                    <span class="quant-display" id="xcostela-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('xcostela')">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Hotdogs -->
+    <section class="categoria">
+        <div class="fundo-escolha">
+            <div class="faixa-escolha">
+                <h2>HOTDOGS</h2>
+            </div>
+        </div>
+        <div class="faixa-escolha2"></div>
+        <div class="cardapio-escolha" id="hotdogs">
+
+            <!-- Dogão Mostarda  -->
+            <div class="produto">
+                <img src="imagens/Img_Dog_mostard.png" alt="Img Dogão Mostarda">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>Dogão Mostarda</span>
+                        <div class="pontos"></div>
+                        <span>R$13,90</span>
+                    </div>
+                    <p>Pão de hotdog, salsicha e mostarda.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('dogMostarda')">−</button>
+                    <span class="quant-display" id="dogMostarda-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('dogMostarda')">+</button>
+                </div>
+            </div>
+
+            <!-- Dog-Acebolado -->
+            <div class="produto">
+                <img src="imagens/Img_Dog_Acebo.png" alt="Img Dogão_Acebolado">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>Dogão Acebolado</span>
+                        <div class="pontos"></div>
+                        <span>R$13,90</span>
+                    </div>
+                    <p>Pão de hotdog, salsicha e cebola.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('dogAcebolado')">−</button>
+                    <span class="quant-display" id="dogAcebolado-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('dogAcebolado')">+</button>
+                </div>
+            </div>
+
+            <!-- Dog-Calabresa -->
+            <div class="produto">
+                <img src="imagens/Img_Dog_calabr.png" alt="Img Dogão_Calabresa">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>Dogão c/ Calabresa</span>
+                        <div class="pontos"></div>
+                        <span>R$13,90</span>
+                    </div>
+                    <p>Pão de hotdog, salsicha e calabresa.</p>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('dogCalabresa')">−</button>
+                    <span class="quant-display" id="dogCalabresa-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('dogCalabresa')">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Bebidas -->
+    <section class="categoria">
+        <div class="fundo-escolha">
+            <div class="faixa-escolha">
+                <h2>BEBIDAS</h2>
+            </div>
+        </div>
+        <div class="faixa-escolha2"></div>
+        <div class="cardapio-escolha" id="bebidas">
+
+            <!-- Suco de Laranja -->
+            <div class="produto">
+                <img src="imagens/Img_suco.png" alt="Img Suco de Laranja">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>Suco de Laranja</span>
+                        <div class="pontos"></div>
+                        <span>R$10,00</span>
+                    </div>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('sucLaranja')">−</button>
+                    <span class="quant-display" id="sucLaranja-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('sucLaranja')">+</button>
+                </div>
+            </div>
+
+            <!-- Refrigerante de Cola -->
+            <div class="produto">
+                <img src="imagens/Img_refri_cola.png" alt="Img Refrigerante de Cola">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>Refrigerante de Cola</span>
+                        <div class="pontos"></div>
+                        <span>R$6,50</span>
+                    </div>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('refriCola')">−</button>
+                    <span class="quant-display" id="refriCola-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('refriCola')">+</button>
+                </div>
+            </div>
+
+            <!-- Refrigerante de Guaraná -->
+            <div class="produto">
+                <img src="imagens/Img_refri_guara.png" alt="Img Refrigerante de Guaraná">
+                <div class="produto-info">
+                    <div class="produto-descricao">
+                        <span>Refrigerante de Guaraná</span>
+                        <div class="pontos"></div>
+                        <span>R$6,50</span>
+                    </div>
+                </div>
+                <div class="quantidade">
+                    <button class="quant-btn" onclick="subtrairQuant('refriGuara')">−</button>
+                    <span class="quant-display" id="refriGuara-quant">0</span>
+                    <button class="quant-btn" onclick="adicionarQuant('refriGuara')">+</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- botões -->
+    <section class="botoes">
+        <div class="total-display">
+            TOTAL: <span id="total">R$0,00</span>
+        </div>
+        <a href="finalizacao.html" class="carrinho" onclick="enviarCarrinho()">
+            <img src="imagens/carrinho.png" alt="Carrinho">
+            <span>CARRINHO</span>
+        </a>
+    </section>
+
+    <!-- Notificação -->
+    <div id="notificacao" class="notificacao">
+        Item adicionado ao carrinho!
+    </div>
+
+    <!--Rodapé-->
+    <footer id="final" class="rodape">
+        <div class="rodape-alinhar">
+            <div>
+                <div class="imagem-rodape">
+                    <img src="imagens/logo-rodape.png" alt="Logo de rodapé">
+                </div>
+
+                <div class="imagem-sociais">
+                    <a href="https://encurtador.com.br/eYuIa" target="_blank">
+                        <img src="imagens/icone_instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://web.whatsapp.com/" target="_blank">
+                        <img src="imagens/icone_whatsapp.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+            <div class="rodape-texto">
+                <p>A SANCTUS PANIS É UMA EMPRESA QUE VISA QUALIDADE E TRANSPARÊNCIA! </p>
+                <span class="espaco">FALE CONOSCO</span>
+            </div>
+        </div>
+        <div class="registrado">
+            <p class="espaco">&copy Copyright 2025 MothDeloper</p>
+        </div>
+    </footer>
+
+    <!-- Chamada do script.js -->
+    <script src="script_cardapio.js"></script>
+
+
+</body>
+
+</html>

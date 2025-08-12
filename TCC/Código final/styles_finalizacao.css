@@ -1,0 +1,911 @@
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=Protest+Strike&family=Rubik+Doodle+Shadow&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #c30f05;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.fundo {
+    background-color: #fd7d10;
+}
+
+.Superior_Tela01 {
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.Superior_Tela01 img {
+    width: 550px;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+.logo-maior {
+    background-color: #c30f05;
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.logo-maior img {
+    height: auto;
+    width: 37.5rem;
+}
+
+/* Estilo da faixa de opções */
+.faixa-opcoes {
+    padding: 20px 20px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    align-items: center;
+    margin: 0 auto;
+}
+
+/* Estilo das opções -  cardápio, endereço, instagram e sobre*/
+.opcoes a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    /* tira sublinhado */
+    transition: all 0.3s ease;
+    /*Transição suave dos elementos */
+}
+
+/* Movimento e mudança de cor das opções */
+.opcoes a:hover {
+    transform: translateY(-2px);
+    color: #c30f05;
+}
+
+.opcoes img {
+    width: 50px;
+}
+
+/*Corpo geral, antes do rodapé (conf. globais) */
+.fundo-escolha {
+    background-color: #F6A811;
+    padding: 5px;
+}
+
+.faixa-carrinho {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.faixa-carrinho2 {
+    background-color: #E26D0C;
+    padding: 15px;
+}
+
+.faixa-detalhamento {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    align-items: center;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/*Todos os h2 da página*/
+h2 {
+    font-family: "Protest Strike", sans-serif;
+    font-style: normal;
+    color: #fa760a;
+    font-size: 4rem;
+    /*O tamanho não estava alterando, então usei esse atributo para forçar o css de tamanho */
+    text-align: left;
+    text-shadow:
+        -1px -1px 0 #fff,
+        1px -1px 0 #fff,
+        -1px 1px 0 #fff,
+        1px 1px 0 #fff;
+}
+
+/* Lista de itens do carrinho */
+.escolhas-cliente {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.itens-carrinho {
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    gap: 10px;
+}
+
+/* Blocos de produtos */
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    border-radius: 2rem;
+    position: relative;
+    box-shadow: 0 0 1rem black(0, 0, 0, 0.05);
+    border: 2px solid white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Efeito de elevar quando o mouse passar*/
+.produto:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+/* Imagem do produto */
+.produto img {
+    width: auto;
+    height: 8rem;
+    border-radius: 2.5rem;
+}
+
+/* Informações do produto */
+.produto-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Estilo de legenda*/
+.produto-info p {
+    font-size: 1.3rem;
+    color: white;
+}
+
+/* Estilo de nome e valor */
+.produto-descricao {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    font-size: 1.7rem;
+    line-height: 2.4rem;
+    text-align: left;
+}
+
+/* Estilo dos pontos */
+.pontos {
+    flex: 1;
+    border-bottom: 3px dotted white;
+    margin: 0.5rem;
+}
+
+/* Estilo do botão de quantidade */
+.quantidade {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 25px;
+    padding: 0.5rem 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Mais e menos do botão */
+.quant-btn {
+    width: 35px;
+    height: 35px;
+    border: none;
+    color: black;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+
+/* Númeração do botão */
+.quant-display {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: black;
+    min-width: 30px;
+    text-align: center;
+}
+
+/* Carregando */
+.carregando {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+}
+
+.circulo {
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-top: 4px solid white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+/*animação do circulo*/
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Estado vazio */
+.carrinho-vazio {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+}
+
+/*---------------SEÇÃO Botões - TOTAL E CARRINHO --------------------------------------------------*/
+/*Bloco de controle de alinhamento do botões */
+.botoes {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-family: Arial bold, sans-serif;
+}
+
+.voltar {
+    background: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+}
+
+.voltar span {
+    padding: 0px 5px;
+    color: #c30f05;
+    font-size: 15px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+    /* tira sublinhado */
+}
+
+/* Hover do botão */
+.voltar:hover {
+    transform: scale(1.05);
+}
+
+.voltar span:hover {
+    color: #F6A811;
+
+}
+
+.total-display {
+    background: white;
+    color: #c30f05;
+    padding: 0.8rem;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 1.3rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.total-display span {
+    color: black;
+}
+
+/*DETALHAMENTO*/
+/*espaço do detalhamento*/
+.espaco-detalhamento {
+    padding: 20px 0px;
+}
+
+.forma-detalhamento {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0px 10px;
+}
+
+/*Estilizando todos os "Label" de forma global */
+label {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 1.5rem;
+}
+
+/*Input do nome ou apelido / caso o usuário desejo detalhar alguma coisa */
+.forma-detalhamento input {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1rem;
+    resize: none;
+    height: auto;
+    border-radius: 8px;
+    padding: 0.7rem;
+    border: 2px solid #c30f05;
+    outline: none;
+}
+
+/*Input movimento*/
+.forma-detalhamento input:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Estados de validação - nome*/
+.forma-detalhamento input.error {
+    border: 2px solid #f44336;
+    background: #ffebee;
+}
+
+.forma-detalhamento input.success {
+    border: 2px solid #4caf50;
+    background: #e8f5e8;
+}
+
+/*Estilizando placeholder do Input do nome/apelido / caso o usuário desejo detalhar alguma coisa */
+input::placeholder {
+    color: gray;
+    font-size: 1rem;
+}
+
+/*Estilizando o título da forma de pagamento */
+.pagamento h3 {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* fundo pagamento */
+.pagamento {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+/* posição botões pagamento */
+.pagamento-opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    padding: 0px 10px;
+}
+
+/*Estilizando botões de forma de pagamento */
+.pagamento-btn {
+    background-color: white;
+    color: black;
+    padding: 8px 20px;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border: none;
+}
+
+.pagamento-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* ligação com JS para selecionar forma de pagamento*/
+.pagamento-btn.selected {
+    background-color: #F6A811;
+}
+
+.forma-finalizar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0px 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.finalizar-btn {
+    border: none;
+    background-color: white;
+    color: #c30f05;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.finalizar-btn:hover {
+    background-color: #F6A811;
+    color: white;
+}
+
+/* Aparece quando não tem nome ou opção de pagamento SELECIONADOS*/
+.finalizar-btn:disabled {
+    background: #ccc;
+    color: white;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+.notification {
+    /* Posicionamento como Pop-up Flutuante */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+
+    /* Aparência */
+    color: rgb(0, 0, 0);
+    background-color: #F6A811;
+    border: 3px solid #ffffff;
+    border-radius: 15px;
+    font-family: Arial, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+    font-size: 1.3rem;
+    line-height: 1.4;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);   
+    display: none;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+
+    /* NOVO: Padding interno para dar espaço ao conteúdo */
+    padding: 2rem;
+}
+
+/* CORREÇÃO: Removida a margem negativa e ajustado o layout */
+.notification h2 {
+    font-family: "Protest Strike", sans-serif;
+    line-height: 1.2;
+    color: #c30f05;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+}
+
+/* Ajuste no botão de fechar para o novo layout do pop-up */
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    cursor: pointer;
+    font-size: 2rem;
+    color: white;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.logo-notificacao{
+    width: 70px;
+    height: 70px;
+    background: rgb(255, 255, 255);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.logo-notificacao img {
+    width: 82px;
+    height: auto;
+}
+
+.aviso {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+.atencao {
+    color: red;
+    font-weight: bold;
+}
+
+.forma-de-pag {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+    font-size: 1.3rem;
+    margin-top: 10px;
+    display: flex;
+    align-items: self-start;
+    flex-wrap: wrap;
+}
+
+.espaco {
+    padding: 5px;
+}
+
+.forma-pagamento {
+    font-size: 1.5rem;
+    text-decoration: underline;
+}
+
+.carregando {
+    display: inline-block;
+    padding: 7px;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    border-top: 4px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.carregando-total {
+    display: inline-block;
+    padding: 7px;
+    border: 4px solid rgba(0, 0, 0, 0.3);
+    border-top: 4px solid black;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.forma-total {
+    margin: 0 auto;
+    display: flex;
+    margin-top: 10px;
+    justify-content: space-between;
+}
+
+.botao {
+    margin-top: auto;
+    padding-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.botao-cont_comprando {
+    border: none;
+    background-color: white;
+    color: #c30f05;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.botao-cont_comprando:hover {
+    color: #ffffff;
+    background-color: #c30f05;
+    transform: translateY(-5px);
+}
+
+/*FIM TESTE NOTIFICAÇÃO*/
+
+/*RODAPÉ*/
+.rodape {
+    background-color: #fa760a;
+}
+
+/*Rodapé - alinhamento das imagens e texto*/
+.rodape-alinhar {
+    padding-top: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-left: -300px;
+    transition: all 0.3s ease;
+    /*Transição suave dos elementos */
+}
+
+.imagem-rodape img {
+    width: 130px;
+}
+
+.imagem-sociais img {
+    padding-top: 10px;
+    width: 30px;
+    margin-left: 20px;
+}
+
+.imagem-sociais a {
+    text-decoration: none;
+    /* Remove o sublinhado do link */
+}
+
+/*Rodapé - fonte texto*/
+.rodape-texto {
+    color: black;
+    font-family: Arial bold, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    margin-left: 80px;
+}
+
+.espaco {
+    display: block;
+    /* força quebra de linha */
+    margin-top: 20px;
+    /* espaço extra acima */
+}
+
+.registrado p {
+    font-family: Arial bold, sans-serif;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    margin-left: -950px;
+    padding: 10px 0px;
+}
+
+
+
+/*---------------SEÇÃO RESPONSIVO -----------------------------------------------------*/
+/* Aplica estilo para telas menores que 1200px - alinhar rodape para não sair da margem */
+@media (max-width: 1200px) {
+    .rodape-alinhar {
+        margin-left: 0px;
+    }
+
+    .registrado p {
+        margin-left: -640px;
+    }
+}
+
+/* Aplica estilos específicos para telas com largura máxima de 768px (como celulares e tablets) */
+@media (max-width: 768px) {
+    .Superior_Tela01 {
+        gap: 20px;
+    }
+
+    .Superior_Tela01 img {
+        width: 300px;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .logo-maior {
+        padding: 1.5rem 1rem;
+        /* Tamanho para tablets */
+    }
+
+    .logo-maior img {
+        width: 380px;
+        /* Tamanho para tablets */
+    }
+
+    .faixa-opcoes {
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .opcoes a {
+        font-size: 15px;
+    }
+
+    .opcoes img {
+        width: 40px;
+    }
+
+    /*Carrinho*/
+    h2 {
+        font-size: 3rem;
+    }
+
+    .escolhas-cliente {
+        gap: 1rem;
+    }
+
+    .produto {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .produto-info {
+        gap: 0rem;
+    }
+
+    .produto-descricao {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .pontos {
+        display: none;
+    }
+
+    /*detalhamento*/
+    .pagamento-opcoes {
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* rodapé  */
+    .rodape-alinhar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rodape-texto {
+        padding: 30px 0;
+        margin-left: 40px;
+    }
+
+    .registrado p {
+        margin-left: 0px;
+    }
+
+}
+
+/* Aplica estilos específicos para telas com largura máxima de 480px (geralmente celulares pequenos) */
+@media (max-width: 480px) {
+    .Superior_Tela01 {
+        gap: 10px;
+    }
+
+    .Superior_Tela01 img {
+        width: 170px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .logo-maior {
+        padding: 1rem 0.5rem;
+        /* Tamanho para mobile */
+    }
+
+    .logo-maior img {
+        width: 300px;
+        /* Tamanho para mobile */
+    }
+
+    .faixa-opcoes {
+        font-size: 0px;
+        gap: 30px;
+
+    }
+
+    .opcoes a {
+        font-size: 0px;
+        gap: 30px;
+    }
+
+    .opcoes img {
+        width: 30px;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .produto {
+        gap: 0.5rem;
+    }
+
+    .produto-info p {
+        font-size: 1.1rem;
+    }
+
+    .produto-descricao {
+        gap: 0rem;
+        font-size: 1.5rem;
+        line-height: 2.2rem;
+    }
+
+    /* Botões - total e voltar */
+    .botoes {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .notification{
+        padding: 10px 10px;
+
+    }
+     .notification h2{
+       padding: 10px 10px;
+    }
+}

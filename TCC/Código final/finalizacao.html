@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalização</title>
+    <link rel="stylesheet" href="styles_finalizacao.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/norwester" rel="stylesheet">
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+    <meta name="theme-color" content="#f5f5f5">
+</head>
+
+<body>
+    <header class="fundo">
+        <div class="Superior_Tela01">
+            <div class="logo">
+                <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+            </div>
+            <img src="imagens/fonte_finalizacao.png" alt="Finalização">
+            <div class="logo">
+                <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+            </div>
+        </div>
+    </header>
+
+    <!--Logo maior da primeira seção-->
+    <section class="logo-maior">
+        <img src="imagens/Sanctus Panis.png" alt="Logo principal">
+    </section>
+
+    <!--Faixa de opções-->
+    <nav class="fundo">
+        <div class="faixa-opcoes">
+            <div class="opcoes">
+                <a href="index.html">
+                    <img src="imagens/icone_inicio.png" alt="Início">
+                    <span>INÍCIO</span>
+                </a>
+            </div>
+            <div class="opcoes">
+                <a href="https://encurtador.com.br/a76fD" target="_blank">
+                    <img src="imagens/icone_localizacao.png" alt="Nossa localização">
+                    <span>NOSSO ENDEREÇO</span>
+                </a>
+            </div>
+            <div class="opcoes">
+                <a href="https://encurtador.com.br/eYuIa" target="_blank">
+                    <img src="imagens/icone_instagram.png" alt="Instagram">
+                    <span>INSTAGRAM</span>
+                </a>
+            </div>
+            <div class="opcoes">
+                <a href="#final">
+                    <img src="imagens/icone_informacao.png" alt="Sobre nós">
+                    <span>SOBRE</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!--Carrinho-->
+    <section class="carrinho">
+        <div class="fundo-escolha">
+            <div class="faixa-carrinho">
+                <h2>CARRINHO</h2>
+                <div class="logo">
+                    <img src="imagens/Logo_sem_fundo.png" alt="logo sanctus panis">
+                </div>
+            </div>
+        </div>
+        <div class="faixa-carrinho2"></div>
+
+        <div class="escolhas-cliente">
+            <!--Essa parte mostrará quais opções o cliente escolheu-->
+
+            <div id="carregando" class="carregando">
+                <div class="circulo"></div>
+                <p>Carregando carrinho...</p>
+            </div>
+
+            <!-- Lista de itens do carrinho -->
+            <div id="itens-carrinho" class="itens-carrinho" style="display: none;">
+                <!-- Os itens serão inseridos aqui via JavaScript -->
+            </div>
+
+            <!-- Estado vazio -->
+            <div id="carrinho-vazio" class="carrinho-vazio" style="display: none;">
+                <samp>Seu carrinho está vazio</span>
+            </div>
+
+        </div>
+
+
+        </div>
+        <div class="botoes">
+            <a href="cardapio.html" class="voltar">
+                <span>VOLTAR</span>
+            </a>
+            <div class="total-display">
+                TOTAL: <span id="total">R$0,00<!--Ixibição em reais do valor total dos lanches--></span>
+            </div>
+        </div>
+    </section>
+
+    <!--Detalhamento-->
+    <section class="detalhamento">
+        <div class="fundo-escolha">
+            <div class="faixa-detalhamento">
+                <h2>DETALHAMENTO</h2>
+            </div>
+        </div>
+
+        <div class="espaco-detalhamento">
+
+            <!-- Campo: Como gostaria de ser chamado -->
+            <div class="forma-detalhamento">
+                <label for="nome">Como gostaria de ser chamado(a):</label><br>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome ou apelido..." required><br>
+            </div>
+
+            <!-- Campo: Algo que não queira no pedido -->
+            <div class="forma-detalhamento">
+                <label for="retirar-pedido">Algo que queira modificar no lanche:</label><br>
+                <input type="text" id="retirar-pedido" name="retirar-pedido"
+                    placeholder="Ex: Não colocar ketchup no Dogão Mostarda, cebola extra no X-Tudo, etc"><br>
+            </div>
+
+            <!-- Seção de pagamento -->
+            <div class="pagamento">
+                <h3>Forma de Pagamento</h3>
+                <div class="pagamento-opcoes">
+                    <button class="pagamento-btn" data-pagamento="pix" onclick="selecionarPagamento('pix')">
+                        Pix</button>
+                    <button class="pagamento-btn" data-pagamento="debito" onclick="selecionarPagamento('debito')">
+                        Cartão de Débito</button>
+                    <button class="pagamento-btn" data-pagamento="credito" onclick="selecionarPagamento('credito')">
+                        Cartão de Crédito</button>
+                    <button class="pagamento-btn" data-pagamento="dinheiro" onclick="selecionarPagamento('dinheiro')">
+                        Dinheiro</button>
+                </div>
+            </div>
+
+            <!-- Botão finalizar -->
+
+            <div class="forma-finalizar">
+                <button class="finalizar-btn" id="btnFinalizar">FINALIZAR</button>
+            </div>
+
+            <div class="notification" id="notification">
+                <span class="close-button" onclick="closeNotification()">X</span>
+                <h2>Pedido Finalizado!</h2>
+                <div class="logo-notificacao">
+                    <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+                </div>
+                <p>Muito obrigado por fazer o pedido! <br>
+                    Agora é só aguardar seu nome ser chamado.
+                    Tempo aproximado de preparo: 30 minutos.</p>
+                <div class="aviso">
+                    <p><span class="atencao">Atenção: </span>Pedidos só podem ser retirados presencialmente.</p>
+                </div>
+                
+                <div class="forma-de-pag">
+                    FORMA DE PAGAMENTO: <!--mostrar qual pagamento foi escolhido na tela anterior-->
+                    <div class="espaco"></div>
+                    <span class="forma-pagamento" id="forma-pagamento">
+                        <span class="carregando"></span>
+                    </span>
+                </div>
+
+                <div class="forma-total">
+                    <div class="total-display">
+                        TOTAL: <span id="total"><!--Ixibição em reais do valor total dos lanches-->
+                            <span class="carregando-total"></span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="botao">
+                    <a href="cardapio.html" class="botao-cont_comprando">Fazer outro pedido</a>
+                </div>
+            </div>
+
+    </section>
+
+    <!--Rodapé-->
+    <footer id="final" class="rodape">
+        <div class="rodape-alinhar">
+            <div>
+                <div class="imagem-rodape">
+                    <img src="imagens/logo-rodape.png" alt="Logo de rodapé">
+                </div>
+
+                <div class="imagem-sociais">
+                    <a href="https://encurtador.com.br/eYuIa" target="_blank">
+                        <img src="imagens/icone_instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://web.whatsapp.com/" target="_blank">
+                        <img src="imagens/icone_whatsapp.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+            <div class="rodape-texto">
+                <p>A SANCTUS PANIS É UMA EMPRESA QUE VISA QUALIDADE E TRANSPARÊNCIA! </p>
+                <span class="espaco">FALE CONOSCO</span>
+            </div>
+        </div>
+        <div class="registrado">
+            <p class="espaco">&copy Copyright 2025 MothDeloper</p>
+        </div>
+    </footer>
+
+    <script src="script_finalizacao.js"></script>
+
+</body>
+
+</html>

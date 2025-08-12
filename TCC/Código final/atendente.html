@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles_atendente.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/norwester" rel="stylesheet">
+    <link rel="shortcut icon" href="imagens/favicon.2.ico" type="image/x-icon">
+    <!--Importando a fonte "Norwester" para o VS Code-->
+    <meta name="theme-color" content="#f5f5f5">
+    <title>Página do Atendente</title>
+</head>
+
+<body>
+    <!--Seção do cabeçalho-->
+    <header class="cor-cabecalho">
+        <div class="Superior_Tela01">
+            <div class="logo">
+                <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+            </div>
+            <h1>ATENDENTE</h1>
+            <div class="logo">
+                <img src="imagens/Logo_sem_fundo.png" alt="Logo Sanctus Panis">
+            </div>
+        </div>
+    </header>
+
+    <!--Seta voltar-->
+    <section class="cor-amarela">
+        <div class="voltar-container">
+            <a href="opcoes.html" target="_self" class="botao-voltar">
+                <img src="./imagens/SetaVoltar.png" alt="ícone de seta voltando">
+                <p>Voltar</p>
+            </a>
+        </div>
+    </section>
+
+    <!--Faixa laranja de fundo-->
+    <div class="cor-laranja"></div>
+
+    <!--Códigos de produtos-->
+    <section class="codigos">
+
+        <!--Seção código dos hambúrgueres-->
+        <div class="categoria">
+            <h2>Hambúrgueres</h2>
+            <div class="produto" data-codigo="101">
+                <div class="produto-codigo">COD 101</div>
+                <div class="produto-info">
+                    <span>X-Tudo</span>
+                    <div class="pontos"></div>
+                    <span>R$15,90</span>
+                </div>
+            </div>
+
+            <!--Código 102-->
+            <div class="produto" data-codigo="102">
+                <div class="produto-codigo">COD 102</div>
+                <div class="produto-info">
+                    <span>X-Bacon</span>
+                    <div class="pontos"></div>
+                    <span>R$15,90</span>
+                </div>
+            </div>
+
+            <!--Código 103-->
+            <div class="produto" data-codigo="103">
+                <div class="produto-codigo">COD 103</div>
+                <div class="produto-info">
+                    <span>X-Salada</span>
+                    <div class="pontos"></div>
+                    <span>R$15,90</span>
+                </div>
+            </div>
+
+            <!--Código 104-->
+            <div class="produto" data-codigo="104">
+                <div class="produto-codigo">COD 104</div>
+                <div class="produto-info">
+                    <span>X-Costela</span>
+                    <div class="pontos"></div>
+                    <span>R$15,90</span>
+                </div>
+            </div>
+        </div>
+
+        <!--Faixa branca-->
+        <div class="faixa-branca"></div>
+
+        <!--Seção código dos hotdogs-->
+        <div class="categoria">
+            <h2>HotDog</h2>
+
+            <!--Código 201-->
+            <div class="produto" data-codigo="201">
+                <div class="produto-codigo">COD 201</div>
+                <div class="produto-info">
+                    <span>Dogão Mostarda</span>
+                    <div class="pontos"></div>
+                    <span>R$13,90</span>
+                </div>
+            </div>
+
+            <!--Código 202-->
+            <div class="produto" data-codigo="202">
+                <div class="produto-codigo">COD 202</div>
+                <div class="produto-info">
+                    <span>Dogão Acebolado</span>
+                    <div class="pontos"></div>
+                    <span>R$13,90</span>
+                </div>
+            </div>
+
+            <!--Código 203-->
+            <div class="produto" data-codigo="203">
+                <div class="produto-codigo">COD 203</div>
+                <div class="produto-info">
+                    <span>Dogão c/ calabresa</span>
+                    <div class="pontos"></div>
+                    <span>R$13,90</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!--Faixa branca-->
+        <div class="faixa-branca"></div>
+
+        <!--Seção código de bebidas-->
+        <div class="categoria">
+            <h2>Bebidas</h2>
+
+            <!--Código 301-->
+            <div class="produto" data-codigo="301">
+                <div class="produto-codigo">COD 301</div>
+                <div class="produto-info">
+                    <span>Suco de Laranja</span>
+                    <div class="pontos"></div>
+                    <span>R$10,00</span>
+                </div>
+            </div>
+
+            <!--Código 302-->
+            <div class="produto" data-codigo="302">
+                <div class="produto-codigo">COD 302</div>
+                <div class="produto-info">
+                    <span>Refrigerante Cola</span>
+                    <div class="pontos"></div>
+                    <span>R$6,50</span>
+                </div>
+            </div>
+
+            <!--Código 303-->
+            <div class="produto" data-codigo="303">
+                <div class="produto-codigo">COD 303</div>
+                <div class="produto-info">
+                    <span>Refrigerante Guaraná</span>
+                    <div class="pontos"></div>
+                    <span>R$6,50</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--Faixa branca-->
+    <div class="faixa-branca"></div>
+
+    <section class="secao-controles">
+
+        <!--Input de código-->
+        <div class="add-cod">
+            <h3>Digite o COD. do produto:<h3>
+                    <div class="add-cod-forma">
+                        <input type="number" name="CODProduto" id="codigo" placeholder="Ex: 101" min="101" max="303">
+                        <button class="adicionar" onclick="adicionarProdutoPorCodigo()">Adicionar</button>
+                    </div>
+        </div>
+
+        <!-- Produtos Adicionados -->
+        <div class="produtos-adicionados-forma">
+            <div class="produtos-adicionados">
+                <h3>Produtos adicionados:</h3>
+                <div id="lista-produtos">
+                    <div class="lista-vazia">
+                        Nenhum produto adicionado ainda
+                    </div>
+                </div>
+                <div class="total-display">
+                    TOTAL: <span id="total">R$0,00<!--Ixibição em reais do valor total dos lanches--></span>
+                </div>
+            </div>
+        </div>
+
+        <!--Input nome do cliente-->
+        <div class="nome-cliente">
+            <h3>Nome do Cliente: <h3>
+                    <input type="text" name="nome-cliente" id="nome-cliente">
+        </div>
+
+        <!--Input de observações no pedido-->
+        <div class="observacoes">
+            <h3>Observações: <h3>
+                    <input type="text" name="observacoes" id="observacoes">
+        </div>
+
+        <!--Botões de forma de pagamento-->
+        <div class="pagamento">
+            <h3>Forma de Pagamento</h3>
+            <div class="pagamento-opcoes">
+                <button class="pagamento-btn" data-pagamento="pix" onclick="selecionarPagamento('pix')">
+                    Pix</button>
+                <button class="pagamento-btn" data-pagamento="debito" onclick="selecionarPagamento('debito')">
+                    Cartão de Débito</button>
+                <button class="pagamento-btn" data-pagamento="credito" onclick="selecionarPagamento('credito')">
+                    Cartão de Crédito</button>
+                <button class="pagamento-btn" data-pagamento="dinheiro" onclick="selecionarPagamento('dinheiro')">
+                    Dinheiro</button>
+            </div>
+        </div>
+
+        <!-- Total e Finalização -->
+        <div class="finaliza">
+            <button class="finalizar-btn" onclick="finalizarPedidoCompleto()" id="btnFinalizar">FINALIZAR</button>
+        </div>
+    </section>
+
+    <!-- Notificação -->
+    <div class="notificacao" id="notificacao"></div>
+
+    <script src="script_atendente.js"></script>
+
+</body>
+
+</html>

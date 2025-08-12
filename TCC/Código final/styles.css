@@ -1,0 +1,392 @@
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=Protest+Strike&family=Rubik+Doodle+Shadow&display=swap');
+
+/* Aplica estilos universais a todos os elementos da página */
+* {
+    margin: 0;
+    /* Remove todas as margens externas dos elementos */
+    padding: 0;
+    /* Remove todos os espaçamentos internos dos elementos */
+    box-sizing: border-box;
+    /* Evita que o elemento ultrapasse o tamanho definido */
+
+}
+
+/* Estilo para o corpo */
+body {
+    background: #c30f05;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/*---------------SEÇÃO 01 -----------------------------------------------------*/
+/* Estilo do fundo do cabeçalho e faixa de opções*/
+.fundo {
+    background-color: #fd7d10;
+}
+
+/* Estilo para o cabeçalho */
+.Superior_Tela01 {
+    padding: 200px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* Estilo para o título do cabeçalho */
+.Superior_Tela01 img {
+    width: 470px;
+}
+
+/* Estilo para os logos */
+.logo {
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para a imagem do logo */
+.logo img {
+    width: 120px;
+    /* ajustar o tamanho do ícone */
+    height: auto;
+}
+
+/*---------------SEÇÃO 02 -----------------------------------------------------*/
+/* Estilo da logo maior */
+.logo-maior {
+    display: flex;
+    justify-content: center;
+    padding: 20px 20px;
+    text-align: center;
+    position: relative;
+}
+
+/* Estilo para a imagem do logo maior*/
+.logo-maior img {
+    height: auto;
+    /* Tamanhos para diferentes telas */
+    width: 600px;
+    /* Tamanho máximo para desktop */
+}
+
+/*---------------SEÇÃO 03 -----------------------------------------------------*/
+/* Estilo da faixa de opções */
+.faixa-opcoes {
+    padding: 20px 20px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    align-items: center;
+    margin: 0 auto;
+}
+
+/* Estilo das opções -  cardápio, endereço, instagram e sobre*/
+.opcoes a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    /* tira sublinhado */
+    transition: all 0.3s ease;
+    /*Transição suave dos elementos */
+}
+
+/* Movimento e mudança de cor das opções */
+.opcoes a:hover {
+    transform: translateY(-2px);
+    color: #c30f05;
+}
+
+.opcoes img {
+    width: 50px;
+}
+
+/*---------------SEÇÃO 04 -----------------------------------------------------*/
+/* Lanches atrativos*/
+.lanches-atrativos {
+    background: #c30f05;
+    padding: 10px 0px;
+}
+
+/* Lanches atrativos texto */
+.lanches-atrativos h2 {
+    font-family: "Protest Strike", sans-serif;
+    color: #fa760a;
+    font-size: 4rem;
+    text-align: center;
+    text-shadow:
+        -1px -1px 0 #fff,
+        1px -1px 0 #fff,
+        -1px 1px 0 #fff,
+        1px 1px 0 #fff;
+}
+
+/* Lanches atrativos - alinhamento*/
+.imagem-lanches {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Lanches atrativos - tamnho imagem*/
+.imagem-lanches img {
+    width: 680px;
+}
+
+/*---------------SEÇÃO 05 -----------------------------------------------------*/
+/*Rodapé*/
+.rodape {
+    background-color: #fa760a;
+}
+
+/*Rodapé - alinhamento das imagens e texto*/
+.rodape-alinhar {
+    padding-top: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-left: -300px;
+    transition: all 0.3s ease;
+    /*Transição suave dos elementos */
+}
+
+.imagem-rodape img {
+    width: 130px;
+}
+
+.imagem-sociais img {
+    padding-top: 10px;
+    width: 30px;
+    margin-left: 20px;
+}
+
+.imagem-sociais a {
+    text-decoration: none;
+    /* Remove o sublinhado do link */
+}
+
+/*Rodapé - fonte texto*/
+.rodape-texto {
+    color: black;
+    font-family: Arial bold, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    margin-left: 80px;
+}
+
+.espaco {
+    display: block;
+    /* força quebra de linha */
+    margin-top: 20px;
+    /* espaço extra acima */
+}
+
+.admin {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-left: 950px;
+}
+
+.admin a {
+    text-decoration: none;
+    /* tira sublinhado */
+    height: 35px;
+    width: 150px;
+    background: #c30f05;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.admin span {
+    padding: 0px 5px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    /* tira sublinhado */
+}
+
+.admin img {
+    width: 15px;
+}
+
+.admin a:hover {
+    background: #F6A811;
+}
+
+.registrado p {
+    font-family: Arial bold, sans-serif;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    margin-left: -950px;
+    padding: 10px 0px;
+}
+
+/*---------------SEÇÃO RESPONSIVO -----------------------------------------------------*/
+/* Aplica estilo para telas menores que 1200px - alinhar rodape para não sair da margem */
+@media (max-width: 1200px) {
+    .rodape-alinhar {
+        margin-left: 0px;
+    }
+
+    .registrado p {
+        margin-left: -640px;
+    }
+
+    .admin {
+        margin-left: 660px;
+    }
+}
+
+/* Aplica estilos específicos para telas com largura máxima de 768px (como celulares e tablets) */
+@media (max-width: 768px) {
+    .Superior_Tela01 {
+        gap: 20px;
+    }
+
+
+    .Superior_Tela01 img {
+        width: 300px;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .logo-maior {
+        padding: 1.5rem 1rem;
+        /* Tamanho para tablets */
+    }
+
+    .logo-maior img {
+        width: 380px;
+        /* Tamanho para tablets */
+    }
+
+    .faixa-opcoes {
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .opcoes a {
+        font-size: 15px;
+    }
+
+    .opcoes img {
+        width: 40px;
+    }
+
+    .lanches-atrativos h2 {
+        font-size: 35px;
+    }
+
+    .imagem-lanches {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imagem-lanches img {
+        width: 600px;
+    }
+
+    .rodape-alinhar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rodape-texto {
+        padding: 30px 0;
+        margin-left: 40px;
+    }
+
+    .registrado p {
+        margin-left: 0px;
+    }
+
+    .admin {
+        padding: 15px 0px;
+        margin-left: 0px;
+    }
+}
+
+/* Aplica estilos específicos para telas com largura máxima de 480px (geralmente celulares pequenos) */
+@media (max-width: 480px) {
+    .Superior_Tela01 {
+        gap: 10px;
+    }
+
+    .Superior_Tela01 img {
+        width: 180px;
+    }
+
+    .logo {
+        width: 80px;
+        height: 80px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .logo-maior {
+        padding: 1rem 0.5rem;
+        /* Tamanho para mobile */
+    }
+
+    .logo-maior img {
+        width: 300px;
+        /* Tamanho para mobile */
+    }
+
+    .faixa-opcoes {
+        font-size: 0px;
+        gap: 30px;
+    }
+
+    .opcoes a {
+        font-size: 0px;
+        gap: 30px;
+    }
+
+    .opcoes img {
+        width: 30px;
+    }
+
+    .lanches-atrativos h2 {
+        font-size: 25px;
+    }
+
+    .imagem-lanches img {
+        width: 360px;
+    }
+}

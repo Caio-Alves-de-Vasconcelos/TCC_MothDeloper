@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles_pedidos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/norwester" rel="stylesheet">
+    <link rel="shortcut icon" href="imagens/favicon.2.ico" type="image/x-icon">
+    <meta name="theme-color" content="#f5f5f5">
+    <title>Pedidos</title>
+</head>
+
+<body>
+
+    <section class="info">
+        <div class="cor-cabecalho">
+            <h1>PEDIDOS</h1>
+        </div>
+    </section>
+
+     <section class="voltar-container">
+        <a href="opcoes.html" target="_self" class="botao-voltar">
+            <p>Voltar</p>
+        </a>
+    </section>
+
+    <section class="container">
+            <div id="loading" class="loading">
+            Carregando pedido...
+        </div>
+
+        <div id="erro" class="erro" style="display: none;">
+            Erro ao carregar dados do pedido.
+        </div>
+
+        <div id="pedido-vazio" class="pedido-vazio" style="display: none;">
+            <p>Não há dados de pedido disponíveis para exibir.</p>
+        </div>
+
+        <div id="pedido-content" class="pedido-container" style="display: none;">
+            
+            <div class="pedido-info">
+                <div class="campo">
+                    <div class="campo-label">Nome do cliente:</div>
+                    <div class="campo-valor" id="nome-cliente">-</div>
+                </div>
+
+                <div class="secao">
+                    <div class="secao-titulo">Hambúrgueres:</div>
+                    <div id="hamburgueres-lista">
+                        <!-- Itens de hambúrgueres serão inseridos aqui -->
+                    </div>
+                </div>
+
+                <div class="secao">
+                    <div class="secao-titulo">HotDogs:</div>
+                    <div id="hotdogs-lista">
+                        <!-- Itens de hotdogs serão inseridos aqui -->
+                    </div>
+                </div>
+
+                <div class="secao">
+                    <div class="secao-titulo">Bebidas:</div>
+                    <div id="bebidas-lista">
+                        <!-- Itens de bebidas serão inseridos aqui -->
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <div class="campo-label">Forma de Pagamento:</div>
+                    <div class="campo-valor" id="forma-pagamento">-</div>
+                </div>
+
+                <div class="campo">
+                    <div class="campo-label">Restrições/Observações:</div>
+                    <div class="campo-valor" id="restricoes">-</div>
+                </div>
+
+                <div class="total-pedido">
+                    <div class="total-valor" id="total-valor">R$ 0,00</div>
+                </div>
+
+                <div class="timestamp" id="timestamp">
+                    <!-- Data e hora do pedido -->
+                </div>
+            </div>
+
+        </div>
+
+        <nav class="navegacao">
+            <button class="nav-btn" id="btn-anterior" onclick="pedidoAnterior()" title="Pedido Anterior">
+                &#8249;
+            </button>
+            <button class="imprimir-btn" onclick="imprimirPedido()" title="Imprimir">
+                Imprimir
+            </button>
+            <button class="nav-btn" id="btn-proximo" onclick="proximoPedido()" title="Próximo Pedido">
+                &#8250;
+            </button>
+        </nav>
+    </section>
+
+    <script src="script_pedidos.js"></script>
+
+</body>
+
+</html>

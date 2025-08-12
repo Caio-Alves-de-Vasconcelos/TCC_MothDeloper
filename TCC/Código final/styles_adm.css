@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=Protest+Strike&family=Rubik+Doodle+Shadow&display=swap');
+
+/* Reset geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #c30f05;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+.cor-cabecalho {
+    background-color: #fd7d10;
+}
+
+/* Container superior */
+.Superior_Tela01 {
+    padding: 200px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.Superior_Tela01 h1 {
+    font-family: "Protest Strike", sans-serif;
+    font-size: 5rem;
+    color: #ffffff;
+    text-shadow:
+        5px 5px 0px #c30f05,
+        -5px -5px 0px #c30f05,
+        5px -5px 0px #c30f05,
+        -5px 5px 0px #c30f05,
+        5px 0px 0px #c30f05,
+        -5px 0px 0px #c30f05,
+        0px 5px 0px #c30f05,
+        0px -5px 0px #c30f05;
+    text-align: center;
+    flex: 1;
+}
+
+/* Logo pequena */
+.logo {
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+/* Logo grande central */
+.logo-maior {
+    display: flex;
+    justify-content: center;
+    text-align: center; 
+}
+
+.logo-maior img {
+    height: auto;
+    width: 500px;
+}
+
+/* Voltar */
+.voltar-container {
+    display: flex;
+    align-items: flex-start;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 15px;
+    padding: 0px 10px;
+}
+
+.botao-voltar {
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.botao-voltar img {
+    width: 50px;
+}
+
+.botao-voltar:hover {
+    color: #F6A811;
+    transform: translateY(-3px);
+}
+
+/* Formulário Login */
+.form-login {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+/* Ajustando Labels de forma global */
+label {
+    font-family: Arial, sans-serif;
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: flex-start;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Inputs */
+#senha,
+#login {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    width: 100%;
+    padding: 0.8rem;
+    align-items: center;
+    border-radius: 15px;
+    border: 2px solid black;
+    outline: none;
+}
+
+/* Botão de acesso */
+.botao-acessar {
+    background-color: white;
+    color: #c30f05;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 0.8rem 1rem;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    width: 7rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.acessar-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.botao-acessar:hover {
+    background-color: #F6A811;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Perca de senha */
+.container-senha-img {
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 3rem;
+    padding: 20px;
+}
+
+.perca-senha {
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.imagem-nome-logo {
+    width: 10rem;
+    height: auto;
+}
+
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .Superior_Tela01 {
+        gap: 10px;
+    }
+
+    .Superior_Tela01 h1 {
+        font-size: 3rem;
+        text-shadow:
+            3px 3px 0px #c30f05,
+            -3px -3px 0px #c30f05,
+            3px -3px 0px #c30f05,
+            -3px 3px 0px #c30f05,
+            3px 0px 0px #c30f05,
+            -3px 0px 0px #c30f05,
+            0px 3px 0px #c30f05,
+            0px -3px 0px #c30f05;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .logo-maior img {
+        width: 340px;
+        /* Tamanho para tablets */
+    }
+
+    .botao-voltar {
+        font-size: 1.2rem;
+        margin-left: 0.5rem;
+    }
+
+    label {
+        font-size: 1rem;
+    }
+
+    #senha,
+    #login {
+        font-size: 1rem;
+        padding: 0.6rem;
+    }
+
+    .botao-acessar {
+        font-size: 1rem;
+        padding: 0.6rem 1.5rem;
+    }
+
+    .perca-senha {
+        text-align: center;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .Superior_Tela01 h1 {
+        font-size: 1.6rem;
+        text-shadow:
+            2px 2px 0px #c30f05,
+            -2px -2px 0px #c30f05,
+            2px -2px 0px #c30f05,
+            -2px 2px 0px #c30f05,
+            2px 0px 0px #c30f05,
+            -2px 0px 0px #c30f05,
+            0px 2px 0px #c30f05,
+            0px -2px 0px #c30f05;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .logo-maior img {
+        width: 250px;
+        /* Tamanho para mobile */
+    }
+    .botao-voltar{
+        position: relative;
+    }
+}

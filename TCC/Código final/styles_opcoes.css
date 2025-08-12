@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Bayon&family=Protest+Strike&family=Rubik+Doodle+Shadow&display=swap');
+
+/* Reset geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #c30f05;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+.cor-cabecalho {
+    background-color: #fd7d10;
+
+}
+
+/* Container superior */
+.Superior_Tela01 {
+    padding: 200px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.Superior_Tela01 h1 {
+    font-family: "Protest Strike", sans-serif;
+    font-size: 5rem;
+    color: #ffffff;
+    text-shadow:
+        5px 5px 0px #c30f05,
+        -5px -5px 0px #c30f05,
+        5px -5px 0px #c30f05,
+        -5px 5px 0px #c30f05,
+        5px 0px 0px #c30f05,
+        -5px 0px 0px #c30f05,
+        0px 5px 0px #c30f05,
+        0px -5px 0px #c30f05;
+    text-align: center;
+    flex: 1;
+}
+
+/* Logo pequena */
+.logo {
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+/* Logo grande central */
+.logo-maior {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.logo-maior img {
+    height: auto;
+    width: 500px;
+}
+
+/* Voltar */
+.voltar-container {
+    display: flex;
+    align-items: flex-start;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 15px;
+    padding: 0px 10px;
+}
+
+.botao-voltar {
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.botao-voltar img {
+    width: 50px;
+}
+
+.botao-voltar:hover {
+    color: #F6A811;
+    transform: translateY(-3px);
+}
+
+.opcoes {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/*Container inteiro */
+.container {
+    display: flex;
+    position: relative;
+    align-items: center;
+    /*alinha verticalmente*/
+    justify-content: center;
+    /*alinha horizontalmente*/
+    border: white;
+    border-radius: 15px;
+    background-color: white;
+    padding: 1.5rem;
+    margin: 1.5rem auto 1.5rem auto;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+.container:hover span {
+    color: #F6A811;
+}
+
+/*Apenas o texto*/
+.container span {
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: black;
+}
+
+/*O link direto (<a>)*/
+.container a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+/*A imagem em si*/
+.container img {
+    width: 4rem;
+    height: auto;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .Superior_Tela01 {
+        gap: 20px;
+    }
+
+    .Superior_Tela01 h1 {
+        font-size: 3rem;
+        text-shadow:
+            3px 3px 0px #c30f05,
+            -3px -3px 0px #c30f05,
+            3px -3px 0px #c30f05,
+            -3px 3px 0px #c30f05,
+            3px 0px 0px #c30f05,
+            -3px 0px 0px #c30f05,
+            0px 3px 0px #c30f05,
+            0px -3px 0px #c30f05;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .logo img {
+        width: 100px;
+    }
+
+    .logo-maior img {
+        width: 380px;
+    }
+
+    .botao-voltar {
+        font-size: 1.2rem;
+        margin-left: 0.5rem;
+    }
+
+    .opcoes {
+        padding: 0px 20px;
+    }
+
+    .container {
+        text-align: center;
+        padding: 1rem;
+    }
+
+    .container span {
+        font-size: 1.5rem;
+    }
+
+    .container img {
+        width: 4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .Superior_Tela01 h1 {
+        font-size: 2.5rem;
+        text-shadow:
+            2px 2px 0px #c30f05,
+            -2px -2px 0px #c30f05,
+            2px -2px 0px #c30f05,
+            -2px 2px 0px #c30f05,
+            2px 0px 0px #c30f05,
+            -2px 0px 0px #c30f05,
+            0px 2px 0px #c30f05,
+            0px -2px 0px #c30f05;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .logo-maior img {
+        width: 300px;
+    }
+
+    .botao-voltar {
+        position: relative;
+    }
+
+    .container {
+        margin: 1rem auto 1rem auto;
+    }
+
+    .container span {
+        font-size: 1.2rem;
+    }
+
+    .container img {
+        width: 3rem;
+    }
+}
