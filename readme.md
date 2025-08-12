@@ -8,7 +8,7 @@ Equipe:
 * Gustavo De Castro Vaz Tostes Teixeira
 * Maria Eva Ferreira Preto
 
-Link do projeto na Saga Senai:
+Link do projeto na Saga Senai: https://plataforma.gpinovacao.senai.br/plataforma/ideia/272372
 
 
 
